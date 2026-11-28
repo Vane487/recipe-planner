@@ -9,6 +9,28 @@
   background: #18221f;
 }
 
+.app-layout--dark .recipe-card,
+.app-layout--dark .page-state,
+.app-layout--dark .meal-plan-form,
+.app-layout--dark .custom-recipe-form,
+.app-layout--dark .recipe-details__hero,
+.app-layout--dark .recipe-details__card,
+.app-layout--dark .my-recipes-page__card,
+.app-layout--dark .meal-plan-page__item,
+.app-layout--dark .about-page__card,
+.app-layout--dark .recipes-page__filters {
+  border-color: #41554b;
+  background: #24332d;
+}
+
+.app-layout--dark .page-state__text,
+.app-layout--dark .my-recipes-page__text,
+.app-layout--dark .meal-plan-page__text,
+.app-layout--dark .about-page__card p,
+.app-layout--dark .recipe-details__description {
+  color: #c7d7cd;
+}
+
 .app-layout__header {
   position: sticky;
   top: 0;
