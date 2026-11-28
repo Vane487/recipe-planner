@@ -1,0 +1,109 @@
+.app-layout {
+  min-height: 100vh;
+  color: #20312c;
+  background: #fffaf4;
+}
+
+.app-layout--dark {
+  color: #eff7f1;
+  background: #18221f;
+}
+
+.app-layout__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  min-height: 4.7rem;
+  padding: 0.8rem max(5vw, 1rem);
+  border-bottom: 1px solid #e8dfd4;
+  background: rgba(255, 250, 244, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.app-layout--dark .app-layout__header {
+  border-color: #35483f;
+  background: rgba(24, 34, 31, 0.94);
+}
+
+.app-layout__brand {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.55rem;
+  color: inherit;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.app-layout__logo {
+  display: grid;
+  width: 2.15rem;
+  height: 2.15rem;
+  place-items: center;
+  color: #ffffff;
+  border-radius: 0.7rem;
+  background: #e85d3f;
+}
+
+.app-layout__nav {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.app-layout__link,
+.app-layout__theme {
+  padding: 0.5rem 0.7rem;
+  color: #53645d;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.app-layout--dark .app-layout__link,
+.app-layout--dark .app-layout__theme {
+  color: #c7d7cd;
+}
+
+.app-layout__link.active,
+.app-layout__link:hover,
+.app-layout__theme:hover {
+  color: #9a311f;
+  background: #ffe6dd;
+}
+
+.app-layout--dark .app-layout__link.active,
+.app-layout--dark .app-layout__link:hover,
+.app-layout--dark .app-layout__theme:hover {
+  color: #ffd1c5;
+  background: #3b302d;
+}
+
+.app-layout__content {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+@media (max-width: 840px) {
+  .app-layout__header {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .app-layout__nav {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

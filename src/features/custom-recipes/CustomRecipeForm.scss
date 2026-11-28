@@ -1,0 +1,7 @@
+.custom-recipe-form { display: grid; gap: 0.85rem; padding: 1.25rem; border: 1px solid #e8dfd4; border-radius: 1rem; background: #ffffff; }
+.custom-recipe-form__heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.custom-recipe-form__title { margin: 0; font-size: 1.25rem; }
+.custom-recipe-form__field { display: grid; gap: 0.35rem; font-weight: 700; }
+.custom-recipe-form__field input, .custom-recipe-form__field textarea { width: 100%; min-height: 2.7rem; padding: 0.55rem; color: #20312c; font: inherit; border: 1px solid #cfd9d3; border-radius: 0.55rem; background: #ffffff; }
+.custom-recipe-form__field textarea { min-height: 5rem; resize: vertical; }
+.custom-recipe-form__error { color: #b42318; font-size: 0.85rem; }

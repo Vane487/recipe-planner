@@ -1,0 +1,14 @@
+.recipe-details { display: grid; gap: 1.25rem; }
+.recipe-details__hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); overflow: hidden; border-radius: 1rem; background: #ffffff; }
+.recipe-details__image { width: 100%; min-height: 300px; height: 100%; object-fit: cover; }
+.recipe-details__intro { display: grid; align-content: center; justify-items: start; gap: 1rem; padding: clamp(1.5rem, 5vw, 4rem); }
+.recipe-details__meta, .recipe-details__title, .recipe-details__instructions, .recipe-details__tags { margin: 0; }
+.recipe-details__meta { color: #a95139; font-weight: 800; }
+.recipe-details__title { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.05; }
+.recipe-details__grid { display: grid; grid-template-columns: 1fr minmax(260px, 0.7fr); gap: 1.25rem; }
+.recipe-details__card { padding: 1.4rem; border: 1px solid #e8dfd4; border-radius: 1rem; background: #ffffff; }
+.recipe-details__subtitle { margin: 0 0 1rem; font-size: 1.25rem; }
+.recipe-details__list { display: grid; gap: 0.6rem; margin: 0; padding-left: 1.2rem; }
+.recipe-details__instructions { line-height: 1.7; white-space: pre-line; }
+.recipe-details__tags { margin-top: 1rem; color: #9a5b45; font-weight: 700; }
+@media (max-width: 720px) { .recipe-details__hero, .recipe-details__grid { grid-template-columns: 1fr; } }

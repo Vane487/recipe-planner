@@ -1,0 +1,9 @@
+.about-page { display: grid; gap: 1.25rem; }
+.about-page__eyebrow, .about-page__title { margin: 0; }
+.about-page__eyebrow { color: #a95139; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.06em; }
+.about-page__title { font-size: clamp(2rem, 5vw, 3rem); }
+.about-page__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.about-page__card { padding: 1.25rem; border: 1px solid #e8dfd4; border-radius: 1rem; background: #ffffff; }
+.about-page__card h2, .about-page__card p { margin: 0; }
+.about-page__card p { margin-top: 0.7rem; color: #61716a; line-height: 1.5; }
+@media (max-width: 720px) { .about-page__grid { grid-template-columns: 1fr; } }

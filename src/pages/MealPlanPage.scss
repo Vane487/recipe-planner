@@ -1,0 +1,10 @@
+.meal-plan-page { display: grid; gap: 1.25rem; }
+.meal-plan-page__eyebrow, .meal-plan-page__title, .meal-plan-page__text, .meal-plan-page__date, .meal-plan-page__item-title { margin: 0; }
+.meal-plan-page__eyebrow, .meal-plan-page__date { color: #a95139; font-size: 0.82rem; font-weight: 800; letter-spacing: 0.06em; }
+.meal-plan-page__title { margin-top: 0.35rem; font-size: clamp(2rem, 5vw, 3rem); }
+.meal-plan-page__text { margin-top: 0.55rem; color: #61716a; }
+.meal-plan-page__list { display: grid; gap: 0.75rem; }
+.meal-plan-page__item { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; border: 1px solid #e8dfd4; border-radius: 0.85rem; background: #ffffff; }
+.meal-plan-page__item-title { margin-top: 0.35rem; font-size: 1.15rem; }
+.meal-plan-page__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+@media (max-width: 620px) { .meal-plan-page__item { align-items: flex-start; flex-direction: column; } }

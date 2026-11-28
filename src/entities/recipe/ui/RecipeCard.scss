@@ -1,0 +1,16 @@
+.recipe-card {
+  display: grid;
+  overflow: hidden;
+  grid-template-rows: 11.5rem auto;
+  border: 1px solid #e8dfd4;
+  border-radius: 1rem;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(70, 48, 37, 0.06);
+}
+
+.recipe-card__image { width: 100%; height: 100%; object-fit: cover; }
+.recipe-card__body { display: grid; gap: 0.8rem; padding: 1rem; }
+.recipe-card__meta, .recipe-card__title { margin: 0; }
+.recipe-card__meta { color: #9a5b45; font-size: 0.85rem; font-weight: 700; }
+.recipe-card__title { font-size: 1.1rem; line-height: 1.25; }
+.recipe-card__actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
