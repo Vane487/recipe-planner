@@ -73,7 +73,10 @@ export const recipeRepository = {
         : '/search.php?s='
 
     const data = await getJson<{ meals: MealDto[] | null }>(path, signal)
-    return (data.meals ?? []).map(toSummary)
+    return (data.meals ?? []).map((meal) => ({
+      ...toSummary(meal),
+      category: meal.strCategory ?? filters.category ?? 'Інше',
+    }))
   },
 
   async getById(id: string, signal?: AbortSignal): Promise<Recipe | null> {
